@@ -1,0 +1,6 @@
+[
+  { "file": "1-home.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-indicator.jpg", "path": "#/indicator/life-expectancy", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-compare.jpg", "path": "#/compare", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-country-phone.jpg", "path": "#/country/JPN", "viewport": { "width": 390, "height": 844 } }
+]
