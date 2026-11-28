@@ -56,7 +56,7 @@ const AtlasCharts = (() => {
         <text x="${left - 8}" y="${y(tick) + 4}" text-anchor="end">${format(indicator, tick, true).replace(/\.0(?=%?$)/, "")}</text>`).join("");
       const vertical = ticks.map(index => `
         <line class="gridline vertical" x1="${x(index)}" x2="${x(index)}" y1="${top}" y2="${bottom}"/>
-        <text x="${x(index)}" y="${plotHeight - 7}" text-anchor="${index === end ? "end" : "middle"}">${years[index]}</text>`).join("");
+        <text x="${x(index)}" y="${plotHeight - 7}" text-anchor="middle">${years[index]}</text>`).join("");
       const ordered = countries.filter(country => country !== emphasis).concat(countries.includes(emphasis) ? [emphasis] : []);
       const paths = ordered.map(country => {
         const points = series(indicator, country).slice(start, end + 1);
